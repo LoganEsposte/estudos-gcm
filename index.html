@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Estudos para a Guarda Civil Municipal de Angra dos Reis: guia, questões, simulado e flashcards.">
+  <meta name="robots" content="noindex">
+  <title>GCM Angra dos Reis · Estudos</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%231d4ed8' d='M16 2 4 7v9c0 7 5 12 12 14 7-2 12-7 12-14V7z'/%3E%3Cpath fill='none' stroke='white' stroke-width='3' d='m10 16 4 4 8-8'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/componentes.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topo">
+    <a class="marca-site" href="#/inicio">GCM <span>Angra</span></a>
+    <div class="topo-acoes">
+      <a class="icone" href="#/busca" data-tela="busca" aria-label="Buscar">🔍</a>
+      <button type="button" class="icone" id="alternar-tema">🌓</button>
+    </div>
+  </header>
+  <nav class="menu" aria-label="Principal">
+    <a href="#/inicio" data-tela="inicio"><span aria-hidden="true">🏠</span>Início</a>
+    <a href="#/materias" data-tela="materias"><span aria-hidden="true">📚</span>Matérias</a>
+    <a href="#/questoes" data-tela="questoes"><span aria-hidden="true">✏️</span>Questões</a>
+    <a href="#/simulado" data-tela="simulado"><span aria-hidden="true">⏱️</span>Simulado</a>
+    <a href="#/revisao" data-tela="revisao"><span aria-hidden="true">🔁</span>Revisão</a>
+    <a href="#/flashcards" data-tela="flashcards"><span aria-hidden="true">🃏</span>Cartões</a>
+    <a href="#/desempenho" data-tela="desempenho"><span aria-hidden="true">📈</span>Progresso</a>
+  </nav>
+  <main id="conteudo" tabindex="-1">
+    <noscript><p>Ative o JavaScript para usar o site.</p></noscript>
+  </main>
+  <footer class="rodape">
+    <p>Material de estudo não oficial, sem vínculo com a Prefeitura ou o IDIB. Parte do conteúdo foi gerada por IA: confira na lei e no edital.</p>
+  </footer>
+  <dialog id="dialogo" aria-label="Nota de correção">
+    <div class="dialogo-corpo"></div>
+    <form method="dialog"><button class="botao">Fechar</button></form>
+  </dialog>
+  <div id="aviso-flutuante" role="status"></div>
+
+  <script src="js/core/namespace.js"></script>
+  <script src="js/dados/edital.js"></script>
+  <script src="js/dados/guia.js"></script>
+  <script src="js/dados/guia-lacunas.js"></script>
+  <script src="js/dados/questoes-simulado.js"></script>
+  <script src="js/dados/questoes-caxias.js"></script>
+  <script src="js/dados/questoes-ipu.js"></script>
+  <script src="js/dados/questoes-maxaranguape.js"></script>
+  <script src="js/dados/questoes-extra.js"></script>
+  <script src="js/dados/flashcards.js"></script>
+  <script src="js/core/utilitarios.js"></script>
+  <script src="js/core/armazenamento.js"></script>
+  <script src="js/core/router.js"></script>
+  <script src="js/core/quiz.js"></script>
+  <script src="js/core/busca.js"></script>
+  <script src="js/views/inicio.js"></script>
+  <script src="js/views/materias.js"></script>
+  <script src="js/views/questoes.js"></script>
+  <script src="js/views/simulado.js"></script>
+  <script src="js/views/revisao.js"></script>
+  <script src="js/views/flashcards.js"></script>
+  <script src="js/views/desempenho.js"></script>
+  <script src="js/views/busca.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
